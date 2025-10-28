@@ -78,6 +78,41 @@ sntpc = { version = "0.6.0", default-features = false, features = [
 ] }
 jiff = { version = "0.2.10", default-features = false, features = ["static"] }
 
+
+[patch.crates-io]
+# make sure to get the latest git rev from github, you can see the latest one here:
+# https://github.com/embassy-rs/embassy/commits/main/
+# embassy-embedded-hal = { git = "https://github.com/embassy-rs/embassy",     rev = "afe9defe31c79444d3bf8eca5e2f0d4161fd96f9" }
+# embassy-executor     = { git = "https://github.com/embassy-rs/embassy",     rev = "afe9defe31c79444d3bf8eca5e2f0d4161fd96f9" }
+# embassy-rp           = { git = "https://github.com/embassy-rs/embassy",     rev = "afe9defe31c79444d3bf8eca5e2f0d4161fd96f9" }
+# embassy-sync         = { git = "https://github.com/embassy-rs/embassy",     rev = "afe9defe31c79444d3bf8eca5e2f0d4161fd96f9" }
+# embassy-time         = { git = "https://github.com/embassy-rs/embassy",     rev = "afe9defe31c79444d3bf8eca5e2f0d4161fd96f9" }
+# embassy-usb          = { git = "https://github.com/embassy-rs/embassy",     rev = "afe9defe31c79444d3bf8eca5e2f0d4161fd96f9" }
+# embassy-usb-driver   = { git = "https://github.com/embassy-rs/embassy",     rev = "afe9defe31c79444d3bf8eca5e2f0d4161fd96f9" }
+trouble-host = { git = "https://github.com/embassy-rs/trouble", rev = "5947f4b99613e5f80826282c2655a8a50ae49d7b"}
+esp-radio = { git = "https://github.com/esp-rs/esp-hal", rev = "ff8457d96a74d650ad59dbea85987623b4dc8711"}
+esp-alloc = { git = "https://github.com/esp-rs/esp-hal", rev = "ff8457d96a74d650ad59dbea85987623b4dc8711"}
+esp-backtrace = { git = "https://github.com/esp-rs/esp-hal", rev = "ff8457d96a74d650ad59dbea85987623b4dc8711"}
+esp-bootloader-esp-idf = { git = "https://github.com/esp-rs/esp-hal", rev = "ff8457d96a74d650ad59dbea85987623b4dc8711"}
+esp-hal = { git = "https://github.com/esp-rs/esp-hal", rev = "ff8457d96a74d650ad59dbea85987623b4dc8711"}
+esp-println = { git = "https://github.com/esp-rs/esp-hal", rev = "ff8457d96a74d650ad59dbea85987623b4dc8711"}
+esp-sync = { git = "https://github.com/esp-rs/esp-hal", rev = "ff8457d96a74d650ad59dbea85987623b4dc8711"}
+esp-rom-sys = { git = "https://github.com/esp-rs/esp-hal", rev = "ff8457d96a74d650ad59dbea85987623b4dc8711"}
+# esp-storage = { git = "https://github.com/esp-rs/esp-hal", rev = "ff8457d96a74d650ad59dbea85987623b4dc8711"}
+xtensa-lx = { git = "https://github.com/esp-rs/esp-hal", rev = "ff8457d96a74d650ad59dbea85987623b4dc8711"}
+xtensa-lx-rt = { git = "https://github.com/esp-rs/esp-hal", rev = "ff8457d96a74d650ad59dbea85987623b4dc8711"}
+# xtensa-lx-rt-proc-macros = { git = "https://github.com/esp-rs/esp-hal", rev = "ff8457d96a74d650ad59dbea85987623b4dc8711"}
+# esp-config = { git = "https://github.com/esp-rs/esp-hal", rev = "ff8457d96a74d650ad59dbea85987623b4dc8711"}
+# esp-hal-embassy = { git = "https://github.com/esp-rs/esp-hal", rev = "ff8457d96a74d650ad59dbea85987623b4dc8711"}
+# esp-hal-procmacros = { git = "https://github.com/esp-rs/esp-hal", rev = "ff8457d96a74d650ad59dbea85987623b4dc8711"}
+# esp-ieee802154 = { git = "https://github.com/esp-rs/esp-hal", rev = "ff8457d96a74d650ad59dbea85987623b4dc8711"}
+# esp-lp-hal = { git = "https://github.com/esp-rs/esp-hal", rev = "ff8457d96a74d650ad59dbea85987623b4dc8711"}
+# esp-metadata = { git = "https://github.com/esp-rs/esp-hal", rev = "ff8457d96a74d650ad59dbea85987623b4dc8711"}
+# esp-metadata-generated = { git = "https://github.com/esp-rs/esp-hal", rev = "ff8457d96a74d650ad59dbea85987623b4dc8711"}
+# esp-riscv-rt = { git = "https://github.com/esp-rs/esp-hal", rev = "ff8457d96a74d650ad59dbea85987623b4dc8711"}
+# esp-wifi = { git = "https://github.com/esp-rs/esp-hal", rev = "ff8457d96a74d650ad59dbea85987623b4dc8711"}
+
+
 [profile.dev]
 # Rust debug is too slow.
 # For debug builds always builds with some optimization
